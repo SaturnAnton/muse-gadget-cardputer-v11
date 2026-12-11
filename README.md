@@ -1,3 +1,4 @@
+> **Moved:** this port now lives in the fork https://github.com/SaturnAnton/muse-gadget-sdk — see PR #705 upstream.
 <!--
 Copyright (c) Meta Platforms, Inc. and affiliates.
 
